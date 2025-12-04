@@ -1,0 +1,44 @@
+{
+  "movies": [
+    {
+      "id": "1",
+      "title": "A Origem",
+      "description": "Dom Cobb é um ladrão habilidoso, o melhor absoluto na perigosa arte da extração, roubando segredos valiosos das profundezas do subconsciente durante o estado de sonho.",
+      "rating": 8.8,
+      "duration": "2h 28m",
+      "genre": "Ficção Científica",
+      "releaseDate": "2010-07-16",
+      "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=500&q=60"
+    },
+    {
+      "id": "2",
+      "title": "O Poderoso Chefão",
+      "description": "O patriarca idoso de uma dinastia do crime organizado transfere o controle de seu império clandestino para seu filho relutante.",
+      "rating": 9.2,
+      "duration": "2h 55m",
+      "genre": "Crime",
+      "releaseDate": "1972-03-24",
+      "poster": "https://images.unsplash.com/photo-1594383679883-92f763a87383?auto=format&fit=crop&w=500&q=60"
+    },
+    {
+      "id": "3",
+      "title": "Interestelar",
+      "description": "Uma equipe de exploradores viaja através de um buraco de minhoca no espaço, na tentativa de garantir a sobrevivência da humanidade.",
+      "rating": 8.6,
+      "duration": "2h 49m",
+      "genre": "Ficção Científica",
+      "releaseDate": "2014-11-07",
+      "poster": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=500&q=60"
+    },
+    {
+      "id": "4",
+      "title": "Matrix",
+      "description": "Um programador de computador descobre que a realidade como ele a conhece é uma simulação criada por máquinas.",
+      "rating": 8.7,
+      "duration": "2h 16m",
+      "genre": "Ação",
+      "releaseDate": "1999-03-31",
+      "poster": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=500&q=60"
+    }
+  ]
+}
