@@ -1,0 +1,51 @@
+/* Container principal da barra */
+.navbar {
+  background-color: #000000; /* Preto fundo */
+  border-bottom: 2px solid #2d2d2d; /* Linha sutil abaixo */
+  padding: 1rem 0;
+  position: sticky; /* Opcional: Mantém o menu no topo ao rolar */
+  top: 0;
+  z-index: 1000;
+}
+
+/* Centraliza e alinha itens */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between; /* Logo na esquerda, links na direita */
+  align-items: center;
+}
+
+/* Estilização da Logo */
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.logo-dev { color: #ffffff; }
+.logo-flix { color: #e50914; /* Vermelho clássico de streaming */ }
+
+/* Links de navegação */
+.nav-links a {
+  color: #b3b3b3;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ffffff;
+}
+
+/* Classe adicionada automaticamente pelo Angular quando o link está ativo */
+.nav-links a.active {
+  color: #ffffff;
+  font-weight: bold;
+  border-bottom: 2px solid #e50914; /* Sublinhado vermelho no item ativo */
+  padding-bottom: 4px;
+}
