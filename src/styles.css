@@ -1,1 +1,9 @@
 /* You can add global styles to this file, and also import other style files */
+/* styles.css */
+html, body {
+  height: 100%;
+  margin: 0;
+  background-color: #141414; /* Fundo geral do app */
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}

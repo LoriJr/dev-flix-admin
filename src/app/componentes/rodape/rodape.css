@@ -1,0 +1,15 @@
+.footer {
+  background-color: #141414; /* Cinza muito escuro */
+  color: #808080;
+  text-align: center;
+  padding: 40px 20px;
+  margin-top: auto; /* Empurra o footer para o final se usar Flexbox no layout pai */
+  font-size: 0.9rem;
+  border-top: 1px solid #2d2d2d;
+}
+
+.tech-stack {
+  font-size: 0.8rem;
+  margin-top: 10px;
+  color: #555;
+}

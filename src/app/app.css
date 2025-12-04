@@ -1,0 +1,15 @@
+/* app.component.css */
+:host {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* Ocupa 100% da altura da tela */
+}
+
+.main-content {
+  flex: 1; /* Faz o conteúdo crescer e empurrar o footer */
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+  box-sizing: border-box;
+}
